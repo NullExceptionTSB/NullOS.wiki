@@ -13,7 +13,7 @@ status HalAddIDTDesc(dword index,
 > index
 
 Specifies at which index in the IDT the descriptor is placed (Also the interrupt number it handles, eg. index 0 would handle "int 0")
-
+***
 > descriptor
 
 A valid `idt_descriptor` struct generated from calling [HalGenerateIDTDesc](https://github.com/NullExceptionTSB/NullOS/wiki/HalGenerateIDTDesc)
