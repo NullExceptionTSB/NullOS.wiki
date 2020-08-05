@@ -6,7 +6,7 @@ Sends and interrupt
 void HalaSendInterrupt(byte interrupt);
 ```
 ## Parameters
->> interrupt
+> interrupt
 
 Specifies which interrupt should be fired
 ## Return Value 
