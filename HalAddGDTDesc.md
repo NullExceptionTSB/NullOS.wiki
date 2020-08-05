@@ -13,7 +13,7 @@ status HalAddGDTDesc(dword index,
 > index
 
 Specifies at which index in the GDT the descriptor is placed
-
+***
 > descriptor
 
 A valid `gdt_descriptor` struct generated from calling [HalGenerateGDTDesc](https://github.com/NullExceptionTSB/NullOS/wiki/HalGenerateGDTDesc)
