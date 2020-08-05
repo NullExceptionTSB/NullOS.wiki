@@ -4,7 +4,7 @@ The HAL is responsible for abstracting x86 features, like the GDT/IDT or keyboar
 
 
 # API DOCUMENTATION
-* [HalInit]
+* [HalInit](https://github.com/NullExceptionTSB/NullOS/wiki/HalInit)
 * [HalGenerateGDTDesc]
 * [HalGenerateIDTDesc]
 * [HalAddGDTDesc]
