@@ -4,13 +4,17 @@ The HAL is responsible for abstracting x86 features, like the GDT/IDT or keyboar
 
 
 # API DOCUMENTATION
+## Functions
+### Main HAL functions
 * [HalInit](https://github.com/NullExceptionTSB/NullOS/wiki/HalInit)
-* [HalGenerateGDTDesc]
-* [HalGenerateIDTDesc]
-* [HalAddGDTDesc]
-* [HalAddIDTDesc]
-* [HalInstallInterruptHandler]
-* [HalSetPitMask]
+* [HalGenerateGDTDesc](https://github.com/NullExceptionTSB/NullOS/wiki/HalGenerateGDTDesc)
+* [HalGenerateIDTDesc](https://github.com/NullExceptionTSB/NullOS/wiki/HalGenerateIDTDesc)
+* [HalAddGDTDesc](https://github.com/NullExceptionTSB/NullOS/wiki/HalAddGDTDesc)
+* [HalAddIDTDesc](https://github.com/NullExceptionTSB/NullOS/wiki/HalAddIDTDesc)
+* [HalInstallInterruptHandler](https://github.com/NullExceptionTSB/NullOS/wiki/HalInstallInterruptHandler)
+* [HalSetPitMask](https://github.com/NullExceptionTSB/NullOS/wiki/HalSetPitMask)
+### HAL Assembly Abstraction functions
+
 
 
 
