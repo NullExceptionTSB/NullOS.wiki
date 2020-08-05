@@ -3,5 +3,14 @@ This page covers the HAL and its API. The HAL is currently a part of the kernel 
 The HAL is responsible for abstracting x86 features, like the GDT/IDT or keyboard controler. It also abstracts a lot of Assembly instructions that are not avalible in C, such as PMIO or modifying control registers.
 
 
+# API DOCUMENTATION
+* [HalInit]
+* [HalGenerateGDTDesc]
+* [HalGenerateIDTDesc]
+* [HalAddGDTDesc]
+* [HalAddIDTDesc]
+* [HalInstallInterruptHandler]
+* [HalSetPitMask]
+
 
 
