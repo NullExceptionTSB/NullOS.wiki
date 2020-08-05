@@ -1,9 +1,9 @@
-## HalGenerateIDTDesc Function
+# HalGenerateIDTDesc Function
 
-# Description
+## Description
 This function generates a valid IDT descriptor structure for later use
 
-# Syntax
+## Syntax
 
 ```c
 idt_descriptor HalGenerateIDTDesc(dword baseAddress, 
@@ -12,7 +12,7 @@ idt_descriptor HalGenerateIDTDesc(dword baseAddress,
 );
 ```
 
-# Parameters
+## Parameters
 > baseAddress
 
 The base address of the desired interrupt handler
