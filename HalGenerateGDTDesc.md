@@ -14,13 +14,18 @@ gdt_descriptor HalGenerateGDTDesc(dword baseAddress,
 
 ## Parameters
 > baseAddress \
+
 Base address of the descriptor
 
+
 > segmentLimit\
+
 The ammount of memory the decriptor covers
 !WARNING! Only first 28 bytes of this value are used ! If you want to use a value larger then 0x0FFFFFFF, specify `gdt_granularity` in gdtFlags (see gdtFlags)
 
+
 > gdtFlags\
+
 The bitflags used for the descriptor
 
 `gdt_accessBit`
