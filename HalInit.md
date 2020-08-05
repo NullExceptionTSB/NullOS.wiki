@@ -11,7 +11,7 @@ status HalInit();
 N/A
 
 ## Return value
-This function returns a SOARE Status code. /
+This function returns a SOARE Status code. \
 A zero return value means the function was successful while a nonzero return value indicates the function failed
 
 ## Notes
