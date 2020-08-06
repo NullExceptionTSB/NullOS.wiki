@@ -1,4 +1,4 @@
-#this page is not a documentation page but a template for pages about functions
+# this page is not a documentation page but a template for pages about functions
 
 
 
