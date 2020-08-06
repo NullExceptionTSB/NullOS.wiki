@@ -6,7 +6,7 @@ Clears the screen
 void VgaClearScreen(char character_attributes);
 ```
 ## Parameters
->> character_attributes
+> character_attributes
 
 Character attributes to use when clearing the screen. Also sets them to default.
 ## Return Value
