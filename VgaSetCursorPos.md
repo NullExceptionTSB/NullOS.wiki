@@ -8,11 +8,11 @@ void VgaSetCursorPos(dword x,
 );
 ```
 ## Parameters
->> x
+> x
 
 The X coordinate to set the cursor to
 ***
->> y
+> y
 
 The Y coordinate to set the cursor to
 ## Return Value
