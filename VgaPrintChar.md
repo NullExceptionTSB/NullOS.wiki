@@ -8,11 +8,11 @@ void VgaPrintChar(char character,
 );
 ```
 ## Parameters
->> character
+> character
 
 Character to print
 ***
->> character_attributes
+> character_attributes
 
 Character attribute byte to use
 ## Return Value
