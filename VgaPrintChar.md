@@ -19,3 +19,4 @@ Character attribute byte to use
 N/A
 ## Notes
 If a character is printed off screen, it will write to invalid memory, possibly corrupting kernel code.
+Line Feed and Carrige Return characters are not printed but interpreted for their specific function.
