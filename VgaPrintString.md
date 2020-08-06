@@ -8,11 +8,11 @@ void VgaPrintString(char* string,
 );
 ```
 ## Parameters
->> character
+> character
 
 Pointer to a null-terminated string
 ***
->> character_attributes
+> character_attributes
 
 Character attribute byte to use
 ## Return Value
