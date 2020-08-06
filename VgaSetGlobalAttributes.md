@@ -7,7 +7,7 @@ VgaSetGlobalAttributes(char character_attributes);
 
 ```
 ## Parameters
->> character_attributes
+> character_attributes
 
 The characer attribute byte to set as default
 ## Return Value
