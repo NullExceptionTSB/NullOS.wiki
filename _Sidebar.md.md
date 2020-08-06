@@ -5,4 +5,4 @@
         * [Kernel VGA Video](https://github.com/NullExceptionTSB/NullOS/wiki/Kernel-VGA-Video)
     * Errors
         * [kernelpanic (Bugcheck codes)](https://github.com/NullExceptionTSB/NullOS/wiki/kernelpanic-Codes)
-        * statuserror (SOARE Status codes)
+        * [statuserror (SOARE Status codes)](https://github.com/NullExceptionTSB/NullOS/wiki/statuserror-Codes)
