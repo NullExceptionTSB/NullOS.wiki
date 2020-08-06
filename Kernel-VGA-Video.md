@@ -10,5 +10,5 @@ Kernel VGA is responsible for providing video functionality to the kernel for de
 * [VgaPrintChar](https://github.com/NullExceptionTSB/NullOS/wiki/VgaPrintChar)
 * [VgaPrintString](https://github.com/NullExceptionTSB/NullOS/wiki/VgaPrintString)
 * [VgaSetGlobalAttributes](https://github.com/NullExceptionTSB/NullOS/wiki/VgaSetGlobalAttributes)
-* [VgaPrintIntegerDec])https://github.com/NullExceptionTSB/NullOS/wiki/VgaPrintIntegerDec)
+* [VgaPrintIntegerDec](https://github.com/NullExceptionTSB/NullOS/wiki/VgaPrintIntegerDec)
 * [VgaPrintIntegerHex](https://github.com/NullExceptionTSB/NullOS/wiki/VgaPrintIntegerHex)
