@@ -3,6 +3,6 @@
       * Kernel API
         * [Hardware Abstraction Layer (HAL)](https://github.com/NullExceptionTSB/NullOS/wiki/Hardware-Abstraction-Layer-(HAL))
         * [Kernel VGA Video](https://github.com/NullExceptionTSB/NullOS/wiki/Kernel-VGA-Video)
-    * Error Standards
+    * Errors
         * kernelpanic (Bugcheck codes)
         * statuserror (SOARE Status codes)
