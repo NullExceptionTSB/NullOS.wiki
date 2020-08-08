@@ -8,4 +8,3 @@ Roadmap:
 - [ ] PE Loader
 - [ ] Convert HAL to be a module
 - [ ] Keyboard IO
-...
