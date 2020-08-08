@@ -3,7 +3,7 @@
       * Kernel API
         * [Hardware Abstraction Layer (HAL)](https://github.com/NullExceptionTSB/NullOS/wiki/Hardware-Abstraction-Layer-(HAL))
         * [Kernel VGA Video](https://github.com/NullExceptionTSB/NullOS/wiki/Kernel-VGA-Video)
-        * [NullKrnl API](https://github.com/NullExceptionTSB/NullOS/wiki/NklKernelPanic)
+        * [NullKrnl API](https://github.com/NullExceptionTSB/NullOS/wiki/NullKrnl-API)
 
     * Errors
         * [kernelpanic (Bugcheck codes)](https://github.com/NullExceptionTSB/NullOS/wiki/kernelpanic-Codes)
